@@ -110,6 +110,9 @@ git clone https://github.com/Thuita24/python-retail-sales-report.git
 ```
 
 2. Navigate to the project directory
-3. Open the notebook in Google Colab  
-4. Run the cells sequentially to execute the exercises and generate the weekly report.
+```
+cd python-retail-sales-report
+```
+4. Open the notebook in Google Colab  
+5. Run the cells sequentially to execute the exercises and generate the weekly report.
 
